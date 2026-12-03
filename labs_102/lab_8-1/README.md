@@ -14,6 +14,37 @@
 
 De netwerkinstellingen van je eigen systeem uitlezen en wijzigen: adres, prefix, gateway en DNS, subnetten berekenen, tijdelijke adressen met `ip`, NetworkManager-profielen, `/etc/hosts` en de hostnaam.
 
+Ubuntu (Debian) maakt *standaard gebruik van `netplan`. Onderstaand de commando's om `netplan` configuratie te laten beheren via `NetworkManager`.
+
+Installeer en activeer `NetworkManager` als `systemd` service.
+```
+sudo apt install network-manager -y
+sudo systemctl enable NetworkManager
+sudo systemctl start NetworkManager
+```
+Voeg nu `renderer: NetworkManager` toe aan je netwerk configuratiebestand. Het `YAML` bestand is te vinden in de directory `/etc/netplan/`.
+```
+cd /etc/netplan
+
+# Voorbeeld
+# network:
+#   version: 2
+#   renderer: NetworkManager
+```
+Activeer nu de `netplan` configuratie. Hierna wordt de netwerkconfiguratie gemanaged via `NetworkManager`.
+
+```
+netplan try
+netplan status
+```
+Controleer nu de netwerkconfiguratie via `nmcli`.
+
+```
+nmcli
+nmcli device show
+```
+Nu is je netwerkconfiguratie ook binnen `NetworkManager` beschikbaar.
+
 ## Opdrachten
 
 1. Wat zijn je IP-adres, prefix, default gateway en DNS-server? Gebruik alleen iproute2 en de configuratiebestanden.
