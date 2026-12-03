@@ -14,7 +14,7 @@
 
 De netwerkinstellingen van je eigen systeem uitlezen en wijzigen: adres, prefix, gateway en DNS, subnetten berekenen, tijdelijke adressen met `ip`, NetworkManager-profielen, `/etc/hosts` en de hostnaam.
 
-Ubuntu (Debian) maakt *standaard gebruik van `netplan`. Onderstaand de commando's om `netplan` configuratie te laten beheren via `NetworkManager`.
+⚠️ Ubuntu (Debian) maakt *standaard* gebruik van `netplan`. Onderstaand de commando's om `netplan` configuratie te laten beheren via `NetworkManager`.
 
 Installeer en activeer `NetworkManager` als `systemd` service.
 ```
