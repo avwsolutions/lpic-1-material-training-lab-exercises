@@ -88,4 +88,4 @@ Probeer de opdrachten eerst zelf. De uitwerkingen staan in [answers.md](answers.
 
 ---
 
-[← Lab Extra.1](../lab_e-1/README.md) · [← Overzicht](../../README.md)
+[← Overzicht](../../README.md) · [Lab Extra.2 →](../lab_e-2/README.md)
